@@ -1,0 +1,22 @@
+# llms.txt - game-engine-prompt-links
+name: game-engine-prompt-links
+description: Prompt index for ljrseals-dev game repos
+license: MIT
+# Read order
+AGENTS.md
+README.md
+PROMPT_LINKS.md
+prompts/00-shared-preamble.md
+# Sections
+prompts/01-engine-P.md
+prompts/02-mengto-skills-S.md
+prompts/03-related-repos-G.md
+prompts/04-more-links.md
+prompts/05-game-maths-M.md
+# Repos covered
+https://github.com/ljrseals-dev/game-engine-docs
+https://github.com/ljrseals-dev/Fight-Game
+https://github.com/ljrseals-dev/The-City-of-the-Eye
+https://github.com/ljrseals-dev/ParallaxForge-V2
+https://github.com/ljrseals-dev/game-maths
+https://github.com/MengTo/Skills
