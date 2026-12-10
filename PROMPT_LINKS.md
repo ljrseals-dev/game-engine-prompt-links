@@ -68,6 +68,7 @@ Repo: https://github.com/MengTo/Skills/tree/main/agent-skills/game-development
 | [Fight-Game](https://github.com/ljrseals-dev/Fight-Game) | Engine (earlier snapshot) | README says Phase 2 done, Phases 3–5 pending; no `engine-sprites`. game-engine-docs is further along. License "TBD" vs MIT. |
 | [The-City-of-the-Eye](https://github.com/ljrseals-dev/The-City-of-the-Eye) | Game built on Fight-Game + game-engine-docs + ParallaxForge-V2 | Has `narrative/`, `parallax/`, `game/systems/`, `engine-notes/INTEGRATION.md`. README says C++ systems are **stubs**. |
 | [ParallaxForge-V2](https://github.com/ljrseals-dev/ParallaxForge-V2) | 7-layer parallax contracts | Referenced by City of the Eye (not yet reviewed). |
+| [engine-cinema](https://github.com/ljrseals-dev/engine-cinema) | Cinematic rendering workspace | Standalone C++20/CMake engine workspace; includes a nine-stage CPU Modern Cinema pipeline and procedural plates. Headless/reference output only; no GPU shader backend or native presentation. Treat as a candidate source/reference module, not a drop-in replacement for the canonical engine. |
 
 ### Prompts
 | # | Prompt | Read first |
@@ -81,6 +82,7 @@ Repo: https://github.com/MengTo/Skills/tree/main/agent-skills/game-development
 | G07 | **Enemies from narrative:** convert `narrative/enemies/` into ECS data + AI behavior | [narrative/](https://github.com/ljrseals-dev/The-City-of-the-Eye/tree/main/narrative) + S08 |
 | G08 | **Tone-contract lint:** check content against the locked tone list (cold · clinical · oddly vibrant; banned: sentimental warmth, pure nostalgia, costless triumph) | [README](https://github.com/ljrseals-dev/The-City-of-the-Eye/blob/main/README.md) |
 | G09 | **Add llms.txt + AGENTS.md** to City of the Eye with read order and the same hardening rules | game-engine-docs [llms.txt](https://github.com/ljrseals-dev/game-engine-docs/blob/main/llms.txt) |
+| G14 | **Engine Cinema integration audit:** compare module ownership, public APIs, CMake targets, image/buffer formats, stage order, coordinate/depth conventions, dependencies, and tests against the canonical engine; propose a narrow adapter plan. No code copy, submodule, or merge until the comparison is reviewed. | [AGENTS.md](https://github.com/ljrseals-dev/engine-cinema/blob/main/AGENTS.md) · [ARCHITECTURE.md](https://github.com/ljrseals-dev/engine-cinema/blob/main/docs/ARCHITECTURE.md) · [IMPLEMENTATION_STATUS.md](https://github.com/ljrseals-dev/engine-cinema/blob/main/docs/IMPLEMENTATION_STATUS.md) · [CINEMA.md](https://github.com/ljrseals-dev/engine-cinema/blob/main/docs/CINEMA.md) · [cinema.hpp](https://github.com/ljrseals-dev/engine-cinema/blob/main/engine-cinema/include/engine/cinema/cinema.hpp) · [test_cinema.cpp](https://github.com/ljrseals-dev/engine-cinema/blob/main/tests/test_cinema.cpp) |
 
 Order to run: **G01 → G02 → G09 → G03**, then G04–G08.
 
@@ -182,3 +184,5 @@ Fight-Game's About text says "Demo to Game Maths" — G01 should decide if game-
 **P13** — Add `asan` / `ubsan` presets and a CI job; document in `BUILD_CONFIGURATION.md`.
 
 **P14** — Diff every claim in `llms.txt` and `README.md` against code/tests; list mismatches and fix docs only.
+
+**G14** — Audit `engine-cinema` as a candidate cinematic subsystem for the canonical engine. Compare APIs, ownership, build graph, pixel formats, stage contracts, coordinate/depth conventions, dependency provenance, and tests. Produce an integration design and explicit incompatibility list; do not copy code, add a submodule, or merge repositories before review.
