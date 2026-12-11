@@ -186,3 +186,19 @@ Fight-Game's About text says "Demo to Game Maths" — G01 should decide if game-
 **P14** — Diff every claim in `llms.txt` and `README.md` against code/tests; list mismatches and fix docs only.
 
 **G14** — Audit `engine-cinema` as a candidate cinematic subsystem for the canonical engine. Compare APIs, ownership, build graph, pixel formats, stage contracts, coordinate/depth conventions, dependency provenance, and tests. Produce an integration design and explicit incompatibility list; do not copy code, add a submodule, or merge repositories before review.
+
+
+---
+
+## MCP server registry
+
+Specialized services for the game-engine workflow. Repository links identify the projects; the one-line purposes below describe their intended roles and are not a claim that every listed capability has been independently verified.
+
+| Server | Repository | Intended responsibility |
+|---|---|---|
+| Unreal MCP — editor control | [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp) | Unreal Editor integration and editor-side project control |
+| Map MCP — map server | [ljrseals-dev/Mcp-server](https://github.com/ljrseals-dev/Mcp-server) | Map and geospatial data services for terrain, roads, buildings, and spatial scene workflows |
+| Camera Prompts — shot/look prompts | [ljrseals-dev/camera-prompts](https://github.com/ljrseals-dev/camera-prompts) | Reusable camera-shot, composition, movement, and visual-look prompt specifications |
+| Brute Genius — exhaustive search | [ljrseals-dev/redesigned-fiesta](https://github.com/ljrseals-dev/redesigned-fiesta) | Exhaustive candidate search and discovery for game-design and parameter-space exploration |
+
+Keep responsibilities separated. Orchestration should use explicit per-server permissions, preserve source provenance, and avoid granting editor or filesystem write access to services that only need to search or provide prompts.
