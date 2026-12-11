@@ -39,3 +39,16 @@ Offline C++23 parallax painter — 7 planes in 2D + ray-marched 3D, no network, 
 | S31 | [design-spatial-ar-readouts](https://github.com/MengTo/Skills/tree/main/agent-skills/procedural-film/design-spatial-ar-readouts) | clinical calibration HUD (+ [design-glass-game-hud](https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/design-glass-game-hud)) |
 
 Other MengTo folders to browse: [ui](https://github.com/MengTo/Skills/tree/main/agent-skills/ui) · [illustration](https://github.com/MengTo/Skills/tree/main/agent-skills/illustration) · [media](https://github.com/MengTo/Skills/tree/main/agent-skills/media) · [workflow](https://github.com/MengTo/Skills/tree/main/agent-skills/workflow)
+
+## MCP server registry
+
+- **Unreal MCP — editor control:** https://github.com/ChiR24/Unreal_mcp  
+  Intended role: Unreal Editor integration and editor-side project control.
+- **Map MCP — map server:** https://github.com/ljrseals-dev/Mcp-server  
+  Intended role: Map and geospatial data services for terrain, roads, buildings, and spatial scene workflows.
+- **Camera Prompts — shot/look prompts:** https://github.com/ljrseals-dev/camera-prompts  
+  Intended role: Reusable camera-shot, composition, movement, and visual-look prompt specifications.
+- **Brute Genius — exhaustive search:** https://github.com/ljrseals-dev/redesigned-fiesta  
+  Intended role: Exhaustive candidate search and discovery for game-design and parameter-space exploration.
+
+These are intended roles, not verified feature inventories. Keep server permissions narrow and preserve provenance when orchestrating them.
